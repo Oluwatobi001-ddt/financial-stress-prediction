@@ -92,7 +92,8 @@ The repository is organised into the following directories:
 - baseline_comparison_v2/
 - hyperparameter_tuning/
 - final_model/
-- visualisations/ – Contains visualisations generated during exploratory data analysis.
+- Visualisations/ – Contains Visualisations generated during exploratory data analysis.
+Large saved model files are managed using Git Large File Storage (Git LFS).
 
 ## Technologies Used
 - **Python** – Main programming language.
